@@ -1,0 +1,105 @@
+:root {
+    --bg: #1a0533;
+    --card-bg: rgba(255, 255, 255, 0.04);
+    --card-border: rgba(180, 100, 255, 0.65);
+    --accent: #c084fc;
+    --accent-2: #f472b6;
+    --btn-from: #c084fc;
+    --btn-to: #f472b6;
+    --btn-text: #1a0533;
+    --input-bg: #2a0a4a;
+    --input-border: rgba(180, 100, 255, 0.25);
+    --input-focus: #c084fc;
+    --text-main: #f3e8ff;
+    --text-sub: #a78bca;
+    --msg-color: #f472b6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(ellipse at 60% 20%, #2d0a5e 0%, #1a0533 60%, #0d001f 100%);
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 22px;
+    padding: 42px 36px;
+    width: 400px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    box-shadow: 0 0 30px rgba(192, 132, 252, 0.2);
+}
+
+h1 {
+    font-size: 26px;
+    font-weight: 700;
+    background: linear-gradient(90deg, var(--btn-from), var(--btn-to));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+h2 {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-sub);
+    margin-top: -8px;
+    margin-bottom: 16px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    background: var(--input-bg);
+    border: 1px solid var(--input-border);
+    border-radius: 10px;
+    font-size: 16px;
+    color: var(--text-main);
+    text-align: center;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: var(--input-focus);
+}
+
+input::placeholder {
+    color: #6b4a8a;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, var(--btn-from), var(--btn-to));
+    color: var(--btn-text);
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#message {
+    font-size: 14px;
+    color: var(--msg-color);
+    min-height: 20px;
+}
