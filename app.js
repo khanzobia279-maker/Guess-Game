@@ -14,5 +14,13 @@ function checkGuess() {
   } 
   else if (guess > luckyNumber) {
     message.innerHTML = "📉 Too high! Try again. (Your guess: " + guess + ")";
-  }
+  } 
+}
+// for reset the game use of reset function will help in reseting the value to 0
+       
+function resetGame() {
+       
+  document.getElementById("guessInput").value = ""; 
+
+  message.innerHTML = "";
 }
