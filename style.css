@@ -103,3 +103,29 @@ button:hover {
     color: var(--msg-color);
     min-height: 20px;
 }
+
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+        max-width: 350px;
+        padding: 30px 24px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 12px;
+    }
+
+    button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    input {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
